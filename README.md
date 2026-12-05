@@ -1,4 +1,3 @@
-# CakeItKing, Toronto demo website
+# Sugarcravings Demo Website
 
-Demo one page website built by Habtech for CakeItKing, Toronto.
-Static site, open index.html. Demo preview only, not the live website.
+One page demo preview built for Sugarcravings (Opebi, Ikeja, Lagos) by Habtech. Not the live website.
