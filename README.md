@@ -1,3 +1,3 @@
-# Sugarcravings Demo Website
+# Deuces Fitness Demo Website
 
-One page demo preview built for Sugarcravings (Opebi, Ikeja, Lagos) by Habtech. Not the live website.
+One page demo preview built for Deuces Fitness (Iju-Ishaga, Lagos) by Habtech. Not the live website.
